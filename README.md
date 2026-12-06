@@ -20,27 +20,27 @@ Source code for Fryrvo Static Page templates
 page end point to to point to (if that make any sence) 
 
 ```bash
-https://fryrvos.github.io/page/public/404
+https://fryrvo.pages.lgbt/page/public/404
 ```
 
 ```bash
-https://fryrvos.github.io/page/public/502
+https://fryrvo.pages.lgbt/page/public/502
 ```
 
 ```bash
-https://fryrvos.github.io/page/public/503
+https://fryrvo.pages.lgbt/page/public/503
 ```
 
 ```bash
-https://fryrvos.github.io/page/public/maintenance
+https://fryrvo.pages.lgbt/page/public/maintenance
 ```
 
 ```bash
-https://fryrvos.github.io/page/public/unknownHost
+https://fryrvo.pages.lgbt/page/public/unknownHost
 ```
 
 ```bash
-https://fryrvos.github.io/page/public/staging
+https://fryrvo.pages.lgbt/page/public/staging
 ```
 
 ### License
