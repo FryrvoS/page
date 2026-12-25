@@ -17,7 +17,9 @@ Source code for Fryrvo Static Page templates
 - `custom/` - custom branding version of the page 
 
 ### URL path
-page end point to to point to (if that make any sence) 
+<details>
+<summary>page end point to to point to (if that make any sence) </summary>
+
 
 ```bash
 https://fryrvo.pages.lgbt/page/public/404
@@ -43,8 +45,10 @@ https://fryrvo.pages.lgbt/page/public/unknownHost
 https://fryrvo.pages.lgbt/page/public/staging
 ```
 
+</details>
+
 ### License
-MIT License 
+[MIT License](/LICENSE.md) 
 
 ---
 <!-- <br>
